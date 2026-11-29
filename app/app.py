@@ -2,9 +2,8 @@
 ========================================================================================
 HỆ THỐNG CHẨN ĐOÁN SỚM NGUY CƠ TIỂU ĐƯỜNG DỰA TRÊN HỌC MÁY (MACHINE LEARNING)
 Đơn vị: Trường Đại học Công nghệ Thông tin & Truyền thông (ICTU)
-Học phần: Học máy (Machine Learning) - Bài kiểm tra kỹ năng số 1
+Học phần: Học máy & Điện toán đám mây
 Nhóm thực hiện: Nhóm 3 (Nguyễn Lê Hoàng, Ngô Xuân Đỉnh, Hà Đức Trung, Trần Đức Đạt)
-Giảng viên hướng dẫn: ThS. Hà Thị Thanh
 ========================================================================================
 """
 
@@ -277,7 +276,6 @@ with st.sidebar:
     - Hà Đức Trung
     - Trần Đức Đạt
     
-    **GVHD:** ThS. Hà Thị Thanh  
     **Đơn vị:** Khoa CNTT - ICTU
     """)
 
@@ -782,7 +780,6 @@ with tab4:
         3. **Hà Đức Trung** (Thiết kế Web App Streamlit & Đóng gói triển khai)
         4. **Trần Đức Đạt** (Biên soạn báo cáo học thuật Word & Kịch bản thuyết trình)
 
-        **Giảng viên hướng dẫn:** ThS. Hà Thị Thanh  
         **Khoa:** Công nghệ Thông tin  
         **Trường:** Đại học Công nghệ Thông tin & Truyền thông - Đại học Thái Nguyên (ICTU)
         """)
